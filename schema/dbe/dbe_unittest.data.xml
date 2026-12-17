@@ -133,7 +133,9 @@
 
 
 <obj class="OnlineSegment" id="ToyOnlineSegment">
- <attr name="T0_ProjectTag" type="string" val="data_test"/> 
+  <attr name="T0_ProjectTag" type="string">
+    <data val="data_test"/>
+  </attr>
  <rel name="IsControlledBy" class="RunControlApplication" id="ToyRunControlApplication"/>
  <rel name="InitialPartition" class="Partition" id="ToyPartition">
  <rel name="Applications">
@@ -155,16 +157,15 @@
 
 <obj class="Computer" id="toyhost.fnal.gov">
  <attr name="HW_Tag" type="enum" val="x86_64-centos7"/>
- <attr name="SW_Tag" type="enum" val="gcc49-opt"/>
  <attr name="Type" type="string" val="Intel(R) Xeon(TM) CPU 3.40GHz"/>
  <attr name="Location" type="string" val=""/>
  <attr name="Description" type="string" val=""/>
  <attr name="HelpLink" type="string" val=""/>
  <attr name="InstallationRef" type="string" val=""/>
  <attr name="State" type="bool" val="1"/>
- <attr name="Memory" type="u16" val="514"/>
+ <attr name="Memory" type="u32" val="514"/>
  <attr name="CPU" type="u16" val="3400"/>
- <attr name="NumberOfCores" type="s16" val="2"/>
+ <attr name="NumberOfCores" type="u16" val="2"/>
  <attr name="RLogin" type="string" val="ssh"/>
 </obj>
 
